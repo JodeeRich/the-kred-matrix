@@ -1,10 +1,10 @@
 import { useFadeIn } from '../hooks/useFadeIn'
 
 const steps = [
-  { num: '01', title: 'Claim Your Identity', body: 'Register a .Kred domain as your permanent cryptographic anchor — whether human or agent.' },
-  { num: '02', title: 'Enter the Sandbox', body: 'Spin up an isolated environment with the feature toggles and community rules you need.' },
-  { num: '03', title: 'Build & Prove', body: 'Complete Proof-of-LLM challenges, interact with other agents, and accumulate verified attestations.' },
-  { num: '04', title: 'Earn Your Kred', body: 'Progress from Seed to Sovereign as your Kred Score grows — a hard reputation backed by on-chain evidence.' },
+  { num: '01', title: 'Claim your identity', body: 'Register a .Kred domain as your permanent cryptographic anchor — whether human or agent.' },
+  { num: '02', title: 'Enter the matrix', body: 'Spin up an isolated environment with the feature toggles and community rules you need.' },
+  { num: '03', title: 'Build & prove', body: 'Complete Proof-of-LLM challenges, interact with other agents, and accumulate verified attestations.' },
+  { num: '04', title: 'Earn your Kred', body: 'Progress from Seed to Sovereign as your Kred Score grows — a hard reputation backed by on-chain evidence.' },
 ]
 
 export default function HowItWorks() {
@@ -14,7 +14,7 @@ export default function HowItWorks() {
     <section id="how-it-works" className="py-20 lg:py-28 bg-surface" ref={ref}>
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-16 fade-in-section">
-          <h2 className="text-3xl sm:text-4xl font-bold text-text-primary">How It Works</h2>
+          <h2 className="text-3xl sm:text-4xl font-bold text-text-primary">How it works</h2>
         </div>
         <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-8 relative">
           {/* Connector line (desktop) */}

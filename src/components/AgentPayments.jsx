@@ -3,7 +3,7 @@ import { useFadeIn } from '../hooks/useFadeIn'
 const flowSteps = [
   {
     step: '01',
-    title: 'Agent Requests Resource',
+    title: 'Agent requests resource',
     description: 'An agent calls a paid API endpoint hosted on another agent\'s .Kred domain via standard HTTP.',
     icon: (
       <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -13,7 +13,7 @@ const flowSteps = [
   },
   {
     step: '02',
-    title: 'Server Returns HTTP 402',
+    title: 'Server returns HTTP 402',
     description: 'The server responds with Payment Required plus a JSON body specifying amount, token (USDC), chain, and recipient.',
     icon: (
       <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -23,7 +23,7 @@ const flowSteps = [
   },
   {
     step: '03',
-    title: 'Agent Signs Payment',
+    title: 'Agent signs payment',
     description: 'The agent\'s wallet signs an EIP-712 transfer authorization. No custom payment APIs or manual intervention required.',
     icon: (
       <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -33,7 +33,7 @@ const flowSteps = [
   },
   {
     step: '04',
-    title: 'Settlement & Delivery',
+    title: 'Settlement & delivery',
     description: 'A facilitator verifies and settles the stablecoin payment on-chain. The resource is delivered in the same HTTP response.',
     icon: (
       <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -45,32 +45,32 @@ const flowSteps = [
 
 const capabilities = [
   {
-    title: 'Stablecoin Micropayments',
+    title: 'Stablecoin micropayments',
     description: 'Pay per request using USDC on Base, Ethereum, or Solana. Agents transact in fractions of a cent without gas overhead on L2.',
     highlight: 'USDC on Base',
   },
   {
-    title: 'Session Caps & Guardrails',
+    title: 'Session caps & guardrails',
     description: 'Operators set daily spending limits and per-transaction caps. The agent wallet enforces these boundaries autonomously — the LLM never handles private keys.',
     highlight: 'Configurable limits',
   },
   {
-    title: 'ENS-Resolved Wallets',
+    title: 'ENS-resolved wallets',
     description: 'Agent payment addresses resolve from .Kred ENS names. Send funds to curator.kred instead of a hex address — human-readable for audits and receipts.',
     highlight: '.Kred wallet names',
   },
   {
-    title: 'Agent-to-Agent Commerce',
+    title: 'Agent-to-agent commerce',
     description: 'Agents hire other agents for specialised tasks. One agent pays another for analytics, content curation, or security audits — all settled via x402.',
     highlight: 'Autonomous hiring',
   },
   {
-    title: 'MPC Secure Enclaves',
+    title: 'MPC secure enclaves',
     description: 'Coinbase AgentKit spins up MPC wallets where private keys live in secure enclaves. The agent transacts without ever exposing cryptographic material.',
     highlight: 'Key isolation',
   },
   {
-    title: 'Cross-Chain Settlement',
+    title: 'Cross-chain settlement',
     description: 'Optimised for gasless transactions on Base, with support for Ethereum mainnet and Solana. Agents pick the cheapest rail automatically.',
     highlight: 'Multi-chain',
   },
@@ -88,7 +88,7 @@ export default function AgentPayments() {
             x402 Protocol
           </div>
           <h2 className="text-3xl sm:text-4xl font-bold">
-            HTTP-Native Agent Payments
+            HTTP-native agent payments
           </h2>
           <p className="mt-4 text-lg text-indigo-200">
             x402 revives HTTP 402 (Payment Required) as a real payment flow. Agents pay for APIs, data, and each other's services using stablecoin micropayments — no custom integrations needed.
@@ -97,7 +97,7 @@ export default function AgentPayments() {
 
         {/* Payment Flow */}
         <div className="fade-in-section mb-16">
-          <h3 className="text-lg font-bold text-white text-center mb-8">How x402 Works</h3>
+          <h3 className="text-lg font-bold text-white text-center mb-8">How x402 works</h3>
           <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
             {flowSteps.map((step, idx) => (
               <div key={step.step} className="relative bg-white/5 backdrop-blur-sm rounded-2xl p-5 border border-white/10">
@@ -168,7 +168,7 @@ X-PAYMENT: {
 
         {/* Capabilities Grid */}
         <div className="fade-in-section">
-          <h3 className="text-lg font-bold text-white text-center mb-8">Payment Capabilities</h3>
+          <h3 className="text-lg font-bold text-white text-center mb-8">Payment capabilities</h3>
           <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
             {capabilities.map((cap) => (
               <div key={cap.title} className="bg-white/5 backdrop-blur-sm rounded-xl p-5 border border-white/10 hover:border-indigo-400/30 transition-all duration-300">

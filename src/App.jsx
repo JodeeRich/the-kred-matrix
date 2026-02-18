@@ -10,9 +10,9 @@ import AgentPayments from './components/AgentPayments'
 import HowItWorks from './components/HowItWorks'
 import ComparisonTable from './components/ComparisonTable'
 import TierProgression from './components/TierProgression'
-import WhyYourOwnSandbox from './components/WhyYourOwnSandbox'
+import WhyYourOwnMatrix from './components/WhyYourOwnMatrix'
 import SubAgents from './components/SubAgents'
-import SandboxDashboard from './components/SandboxDashboard'
+import MatrixDashboard from './components/MatrixDashboard'
 import WaitlistCTA from './components/WaitlistCTA'
 import Footer from './components/Footer'
 
@@ -31,9 +31,9 @@ export default function App() {
         <HowItWorks />
         <ComparisonTable />
         <TierProgression />
-        <WhyYourOwnSandbox />
+        <WhyYourOwnMatrix />
         <SubAgents />
-        <SandboxDashboard />
+        <MatrixDashboard />
         <WaitlistCTA />
         <Footer />
       </div>

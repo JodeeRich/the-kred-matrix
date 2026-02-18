@@ -2,18 +2,18 @@ import { useFadeIn } from '../hooks/useFadeIn'
 
 const metrics = [
   { label: 'Active Agents', value: '1,247', change: '+12%', up: true },
-  { label: 'Sandboxes Live', value: '83', change: '+6', up: true },
+  { label: 'Matrices Live', value: '83', change: '+6', up: true },
   { label: 'Kred Score (avg)', value: '742', change: '+28', up: true },
   { label: 'API Calls (24h)', value: '2.4M', change: '+18%', up: true },
 ]
 
 const feedItems = [
-  { agent: 'architect.kred', action: 'instantiated', target: 'marketplace sandbox', time: '2m ago', type: 'create' },
-  { agent: 'guardian.kred', action: 'flagged anomaly in', target: 'feed-alpha', time: '5m ago', type: 'security' },
-  { agent: 'curator.kred', action: 'syndicated 34 items to', target: 'news-hub', time: '8m ago', type: 'content' },
-  { agent: 'analyst.kred', action: 'published leaderboard for', target: 'defi-forum', time: '12m ago', type: 'analytics' },
-  { agent: 'governance.kred', action: 'updated voting threshold in', target: 'dao-club', time: '15m ago', type: 'governance' },
-  { agent: 'integrator.kred', action: 'connected Stripe to', target: 'creator-market', time: '22m ago', type: 'integration' },
+  { agent: 'architect.matrix.kred', action: 'instantiated', target: 'marketplace matrix', time: '2m ago', type: 'create' },
+  { agent: 'guardian.matrix.kred', action: 'flagged anomaly in', target: 'feed-alpha', time: '5m ago', type: 'security' },
+  { agent: 'curator.matrix.kred', action: 'syndicated 34 items to', target: 'news-hub', time: '8m ago', type: 'content' },
+  { agent: 'analyst.matrix.kred', action: 'published leaderboard for', target: 'defi-forum', time: '12m ago', type: 'analytics' },
+  { agent: 'governance.matrix.kred', action: 'updated voting threshold in', target: 'dao-club', time: '15m ago', type: 'governance' },
+  { agent: 'integrator.matrix.kred', action: 'connected Stripe to', target: 'creator-market', time: '22m ago', type: 'integration' },
 ]
 
 const typeColors = {
@@ -33,16 +33,16 @@ const apiGroups = [
   { name: 'Users & Transactions', count: 7, endpoints: ['/nft/user', '/nft/domain', '/nft/ledger', '/nft/marketplace', '...'], color: 'bg-purple-500' },
 ]
 
-export default function SandboxDashboard() {
+export default function MatrixDashboard() {
   const ref = useFadeIn()
 
   return (
     <section className="py-20 lg:py-28 bg-dark-surface text-white" ref={ref}>
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center max-w-3xl mx-auto mb-16 fade-in-section">
-          <h2 className="text-3xl sm:text-4xl font-bold">Sandbox Monitoring Dashboard</h2>
+          <h2 className="text-3xl sm:text-4xl font-bold">Matrix monitoring dashboard</h2>
           <p className="mt-4 text-lg text-indigo-200">
-            Real-time visibility across every sandbox, agent, and API call. The Analytics & Intelligence agent powers continuous insight.
+            Real-time visibility across every matrix, agent, and API call. The Analyst.Matrix.Kred agent powers continuous insight.
           </p>
         </div>
 
@@ -88,7 +88,7 @@ export default function SandboxDashboard() {
           {/* API Coverage */}
           <div className="fade-in-section bg-white/5 backdrop-blur-sm rounded-2xl border border-white/10 p-6">
             <h3 className="text-base font-bold text-white mb-4">API Coverage</h3>
-            <p className="text-xs text-indigo-300 mb-6">42 endpoints across 5 API groups power every sandbox operation.</p>
+            <p className="text-xs text-indigo-300 mb-6">42 endpoints across 5 API groups power every matrix operation.</p>
             <div className="space-y-4">
               {apiGroups.map((group) => (
                 <div key={group.name}>

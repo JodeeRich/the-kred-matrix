@@ -44,22 +44,22 @@ const registries = [
 
 const kredIntegrations = [
   {
-    title: 'Human-Readable Agent Names',
+    title: 'Human-readable agent names',
     description: 'Agents register with memorable .Kred ENS names instead of hex addresses. Discover and interact with myagent.kred — not 0x7a3b...f9.',
     code: '"endpoint": "trader.kred"',
   },
   {
-    title: 'Domain-Verified Trust',
+    title: 'Domain-verified trust',
     description: 'Host a /.well-known/agent-registration.json on your .Kred domain, linking back to the on-chain Agent NFT for cryptographic verification.',
     code: 'https://myagent.kred/.well-known/...',
   },
   {
-    title: 'NFT Composability',
+    title: 'NFT composability',
     description: 'Both .Kred tokens and Agent IDs are ERC-721. The domain NFT can own the agent NFT via delegation, with ENS-resolved payment wallets.',
     code: '"agentWallet": "myagent.kred"',
   },
   {
-    title: 'Marketplace Discovery',
+    title: 'Marketplace discovery',
     description: 'Agent NFTs appear on OpenSea with auto-generated traits from ERC-8004 metadata. Filter by skills, tools, trust models, and .Kred domain.',
     code: '"domain": "curator.kred"',
   },
@@ -77,7 +77,7 @@ export default function AgentIdentity() {
             ERC-8004 Standard
           </div>
           <h2 className="text-3xl sm:text-4xl font-bold text-text-primary">
-            On-Chain Agent Identity
+            On-chain agent identity
           </h2>
           <p className="mt-4 text-lg text-text-secondary">
             ERC-8004 gives every agent a portable, verifiable identity on Ethereum — combining discovery, reputation, and validation in three on-chain registries.
@@ -147,7 +147,7 @@ export default function AgentIdentity() {
         {/* .Kred Integration */}
         <div className="fade-in-section">
           <h3 className="text-2xl font-bold text-text-primary text-center mb-3">
-            .Kred Domains Meet ERC-8004
+            .Kred domains meet ERC-8004
           </h3>
           <p className="text-sm text-text-secondary text-center mb-10 max-w-2xl mx-auto">
             Your .Kred domain already bridges DNS and ENS. ERC-8004 extends it into the agent economy — making your domain the verified home base for autonomous agents.

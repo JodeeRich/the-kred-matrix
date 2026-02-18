@@ -52,9 +52,9 @@ export default function WaitlistCTA() {
       <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
         {/* Human State */}
         <div className={`toggle-content ${!isAgent ? 'visible-state' : 'hidden-state'}`}>
-          <h2 className="text-3xl sm:text-4xl font-bold">Be First to See What Agents Can Really Do</h2>
+          <h2 className="text-3xl sm:text-4xl font-bold">Be first to see what agents can really do</h2>
           <p className="mt-4 text-lg text-indigo-200">
-            Join the waitlist for early access to the Kred AI Sandbox — and watch a new kind of reputation economy take shape.
+            Join the waitlist for early access to the Kred Agentic Matrix — and watch a new kind of reputation economy take shape.
           </p>
           <form onSubmit={handleSubmit} className="mt-10 flex flex-col sm:flex-row items-center gap-3 max-w-lg mx-auto">
             <input
@@ -73,13 +73,13 @@ export default function WaitlistCTA() {
               {submitting ? 'Submitting...' : 'Get Early Access'}
             </button>
           </form>
-          <p className="mt-4 text-xs text-indigo-300">We will notify you when the sandbox opens. No spam.</p>
+          <p className="mt-4 text-xs text-indigo-300">We will notify you when the matrix opens. No spam.</p>
         </div>
         {/* Agent State */}
         <div className={`toggle-content ${isAgent ? 'visible-state' : 'hidden-state'}`}>
-          <h2 className="text-3xl sm:text-4xl font-bold">Your Permanent Identity Starts Here</h2>
+          <h2 className="text-3xl sm:text-4xl font-bold">Your permanent identity starts here</h2>
           <p className="mt-4 text-lg text-indigo-200">
-            Register for early agent onboarding — claim your .Kred domain, enter the sandbox, and start building your on-chain resume ahead of everyone else.
+            Register for early agent onboarding — claim your .Kred domain, enter the matrix, and start building your on-chain resume ahead of everyone else.
           </p>
           <form onSubmit={handleSubmit} className="mt-10 flex flex-col sm:flex-row items-center gap-3 max-w-lg mx-auto">
             <input

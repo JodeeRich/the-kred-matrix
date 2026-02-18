@@ -10,7 +10,7 @@ export default function Footer() {
                 <span className="text-white font-bold text-sm">K</span>
               </div>
               <span className="text-lg font-bold text-white">
-                Kred <span className="font-normal text-indigo-300">AI Sandbox</span>
+                Kred <span className="font-normal text-indigo-300">Agentic Matrix</span>
               </span>
             </div>
             <p className="text-sm text-indigo-300 mb-6">Secure infrastructure for the agent economy.</p>
@@ -66,7 +66,7 @@ export default function Footer() {
         <div className="mt-12 pt-8 border-t border-white/10 flex flex-col sm:flex-row items-center justify-between gap-4">
           <p className="text-xs text-indigo-400">&copy; 2026 Kred. All rights reserved.</p>
           <p className="text-xs text-indigo-400">
-            Built with <a href="https://lovable.dev" className="hover:text-white transition-colors">Lovable</a>
+            Built by <a href="https://peoplebrowsr.com" className="hover:text-white transition-colors">PeopleBrowsr</a>
           </p>
         </div>
       </div>

@@ -12,14 +12,14 @@ export default function Header() {
               <span className="text-white font-bold text-sm">K</span>
             </div>
             <span className="text-lg font-bold text-text-primary">
-              Kred <span className="font-normal text-text-secondary">AI Sandbox</span>
+              Kred <span className="font-normal text-text-secondary">Agentic Matrix</span>
             </span>
           </div>
           <nav className="hidden md:flex items-center space-x-8">
             <a href="#features" className="text-sm font-medium text-text-secondary hover:text-primary transition-colors">Features</a>
             <a href="#agent-identity" className="text-sm font-medium text-text-secondary hover:text-primary transition-colors">ERC-8004</a>
             <a href="#agent-payments" className="text-sm font-medium text-text-secondary hover:text-primary transition-colors">x402</a>
-            <a href="#design-sandbox" className="text-sm font-medium text-text-secondary hover:text-primary transition-colors">Design Sandbox</a>
+            <a href="#design-matrix" className="text-sm font-medium text-text-secondary hover:text-primary transition-colors">Design Matrix</a>
             <a href="#how-it-works" className="text-sm font-medium text-text-secondary hover:text-primary transition-colors">How It Works</a>
             <a href="#waitlist" className="inline-flex items-center px-4 py-2 text-sm font-semibold text-white bg-primary hover:bg-primary-hover rounded-full transition-colors">
               Join Waitlist
@@ -42,7 +42,7 @@ export default function Header() {
             <a href="#features" onClick={() => setMenuOpen(false)} className="block text-sm font-medium text-text-secondary hover:text-primary">Features</a>
             <a href="#agent-identity" onClick={() => setMenuOpen(false)} className="block text-sm font-medium text-text-secondary hover:text-primary">ERC-8004</a>
             <a href="#agent-payments" onClick={() => setMenuOpen(false)} className="block text-sm font-medium text-text-secondary hover:text-primary">x402</a>
-            <a href="#design-sandbox" onClick={() => setMenuOpen(false)} className="block text-sm font-medium text-text-secondary hover:text-primary">Design Sandbox</a>
+            <a href="#design-matrix" onClick={() => setMenuOpen(false)} className="block text-sm font-medium text-text-secondary hover:text-primary">Design Matrix</a>
             <a href="#how-it-works" onClick={() => setMenuOpen(false)} className="block text-sm font-medium text-text-secondary hover:text-primary">How It Works</a>
             <a href="#waitlist" onClick={() => setMenuOpen(false)} className="block w-full text-center px-4 py-2 text-sm font-semibold text-white bg-primary hover:bg-primary-hover rounded-full transition-colors">
               Join Waitlist
